@@ -1,27 +1,20 @@
-# Getting Started
-
-The project's workflow is designed to accommodate developers who prefer working in a Docker environment or locally on their machines.
-
-## Prerequisites
+# Prerequisites
 Before starting, install the following tools:
  - Node v18+
  - [Docker](https://docs.docker.com/get-docker/) - We use Docker to develop and package our applications.
  - GNU Make - Make provides developers with an interface to interact with projects and their tools, allowing the project to scale without requiring developers to relearn commands.
 
-## Setup
-Simply install dependencies across all projects by running:
+# Getting Started
+1. Install dependencies across all projects by running:
 
 ```shell
 make install
 ```
 
-## Launching Projects
-1. In all app projects, there is a `.env.example` file. **COPY** this file, name it `.env`, and customize it. You should only have to change the ports to make it runnable on your machine.
+2. **COPY** `.env.example` inside `apps/api/` and `apps/frontend/`, paste a new copy in their respective folders, and customize the ports, if necessary.
+    - DO NOT RENAME `.env.example`, otherwise you will remove the file from the repo if you accidentally commit the change.
 
-
-2. Choose how you want to run the applications.
-
-You may choose to run all applications in Docker using:
+3. You may choose to run all applications in Docker using:
 ```
 make dev
 ```

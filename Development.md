@@ -23,6 +23,10 @@ make dev
 ```
 npm run start:dev
 ```
+# Working on Projects
+All development will be done in projects located under apps/ and packages/.
+
+Adding new files to projects must be done within the respective project folder. In most cases, you will never have to add or modify files in the root directory.
 
 # Installing Node Dependencies
 Besides running Make/Docker commands, you only need to run commands in the root directory when installing new Node dependencies.

@@ -45,12 +45,26 @@ If a single commit must change functionality across multiple scopes, the scope c
 If a scope cannot be determined, then the scope can be left empty. It's better to have empty scopes than to clutter up the namespaces.
 
 # GitHub
-## Issues
-The branching convention that should be used is `[iss-number]-[description]`. The iss-number should be the number/id of the issue it's based on, without the hashtag (#). The description should be a short description with dashes in-between instead of spaces. The description should begin with a scope to make it more clear.
+## Creating Feature Branches Manually
+The branch names should follow the convention: `[iss-number]-[description]`.
+- The **iss-number** should be the number/id of the issue it's based on, without the hashtag (#).   
+- The **description** should be a short description with dashes in-between instead of spaces and may begin with a scope such as frontend or api.
 
 `367-frontend-implement-user-profiles`
+
+## Creating Feature Branches Automatically
+Instead of manually creating a branch on your machine, you may create the branch on GitHub instead:
+
+1. Open an issue you want to work on.
+2. Click "Create a Branch" on the right-side panel.
+3. Accept the defaults, optionally change the short description if it bothers you.
+4. Copy the commands to open the branch locally.
+5. Paste the commands in your terminal.
+
+You've now linked a branch to your issue/task!
 
 ## Pull Requests
 When creating your PR, you should link your issue to the PR if it hasn't done so automatically. This will automatically close the issue when the PR is merged and it doubles as documentation as well.
 
-When it comes time to merge, make sure to select the "Merge Commit". The other merge options make bug-hunting harder or cause merge issues later down the line.
+When it comes time to merge, make sure to select the "Squash Commit" unless you have a very specific reason to use "Merge Commit".
+

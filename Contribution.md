@@ -1,4 +1,4 @@
-### Commits
+# Commits
 This project uses the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) and [Angular Convention](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines) as our method of writing meaningful commits with some minor adjustments.
 
 Here are some modified rules:
@@ -7,7 +7,7 @@ Here are some modified rules:
 
 Choosing between commit types can be challenging and seem mostly subjective, especially if you're new. If you're unsure, ask!
 
-#### Types
+## Types
 - **build**: Script or configuration changes that effect how the application is built (compiled, transpiled) or packaged (docker).
 - **chore**: Non-code changes not covered in build, docs, or ci, such as dependency updates, tool configurations, and file renaming; serves as a 'miscellaneous' type.
 - **ci**: CI/CD changes.
@@ -19,7 +19,7 @@ Choosing between commit types can be challenging and seem mostly subjective, esp
 - **style**: Any changes that involve code style or formatting enhancements.
 - **test**: Code-testing changes.
 
-##### What type do I use if I need to remove a feature?
+### What type do I use if I need to remove a feature?
 If you need to **remove** a feature, it's been argued for a long time to be a _refactor_ but I believe you should use [feat](https://stackoverflow.com/questions/48075169/semantic-commit-type-when-remove-something/73944665#73944665), as answered by [Fernando](https://stackoverflow.com/users/1401341/fernando).
 
 > Use feat when you add or remove a feature. <br/><br/>
@@ -33,7 +33,7 @@ feat: remove price filtering
 Removed price filtering functionality from the web app and api because blah blah blah.
 ```
 
-#### Scope
+## Scope
 Some valid scope names include:
  - api
  - frontend
@@ -44,13 +44,13 @@ If a single commit must change functionality across multiple scopes, the scope c
 
 If a scope cannot be determined, then the scope can be left empty. It's better to have empty scopes than to clutter up the namespaces.
 
-### GitHub
-#### Issues
+# GitHub
+## Issues
 The branching convention that should be used is `[iss-number]-[description]`. The iss-number should be the number/id of the issue it's based on, without the hashtag (#). The description should be a short description with dashes in-between instead of spaces. The description should begin with a scope to make it more clear.
 
 `367-frontend-implement-user-profiles`
 
-#### Pull Requests
+## Pull Requests
 When creating your PR, you should link your issue to the PR if it hasn't done so automatically. This will automatically close the issue when the PR is merged and it doubles as documentation as well.
 
 When it comes time to merge, make sure to select the "Merge Commit". The other merge options make bug-hunting harder or cause merge issues later down the line.

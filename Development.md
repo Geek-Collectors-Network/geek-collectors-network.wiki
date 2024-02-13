@@ -23,3 +23,13 @@ make dev
 ```
 npm run start:dev
 ```
+
+# Installing Node Dependencies
+Besides running Make/Docker commands, you only need to run commands in the root directory when installing new Node dependencies.
+
+To install a new dependency for a project, you have to add a `-w [path/to/project]` option:
+```shell
+npm install -w ./apps/frontend -P react react-dom
+npm install -w ./apps/api -D @types/helmet
+```
+

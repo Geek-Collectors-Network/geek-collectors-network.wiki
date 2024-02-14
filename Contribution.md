@@ -56,7 +56,7 @@ The branch names should follow the convention: `[iss-number]-[description]`.
 Instead of manually creating a branch on your machine, you may create the branch on GitHub instead:
 
 1. Open an issue you want to work on.
-2. Click "Create a Branch" on the right-side panel.
+2. Click "Create a Branch" on the right-side panel under "Development".
 3. Accept the defaults, optionally change the short description if it bothers you.
 4. Copy the commands to open the branch locally.
 5. Paste the commands in your terminal.

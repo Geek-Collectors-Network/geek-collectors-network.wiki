@@ -57,7 +57,7 @@ Instead of manually creating a branch on your machine, you may create the branch
 
 1. Open an issue you want to work on.
 2. Click "Create a Branch" on the right-side panel under "Development".
-3. Accept the defaults, optionally change the short description if it bothers you.
+3. Accept the defaults, optionally change the name (w/o removing the iss-number).
 4. Copy the commands to open the branch locally.
 5. Paste the commands in your terminal.
 

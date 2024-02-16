@@ -19,6 +19,13 @@ make install
 make dev
 ```
 
+This will build and runs all apps , each in their own container, using docker compose. You can view these with `docker compose ps`.
+The apps are:
+- `api-dev` - the backend api
+- `frontend-dev` - the clientside frontend
+- `mysql-dev` - the MySQL database
+- `phpmyadmin-dev` - a DB admin app for viewing the database at `localhost:3007`
+
 **OR** launch each manually by changing the directory to each project in "apps/" and running:
 ```
 npm run start:dev
@@ -47,4 +54,14 @@ To install a new dependency for a project, you have to add a `-w [path/to/projec
 npm install -w ./apps/frontend -P react react-dom
 npm install -w ./apps/api -D @types/helmet
 ```
+
+# Database
+
+Can be started manually by running:
+
+```
+docker run --rm -v "$(pwd)/docker/mysql/initdb:/docker-entrypoint-initdb.d" -e MYSQL_ROOT_PASSWORD=dev -p 0.0.0.0:3306:3306 --name gcn-mysql mysql:8.3.0
+```
+
+If `ctrl-C` doesn't end this you can do so from another terminal by running `docker rm -f gcn-mysql`.
 

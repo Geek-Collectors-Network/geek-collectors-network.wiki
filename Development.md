@@ -23,6 +23,12 @@ make dev
 ```
 npm run start:dev
 ```
+
+To view server output run:
+```
+make logs SERVICE=api-dev
+```
+
 # Working on Projects
 All development will be done in projects located under apps/ and packages/.
 

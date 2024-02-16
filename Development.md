@@ -29,6 +29,11 @@ To view server output run:
 make logs SERVICE=api-dev
 ```
 
+To shutdown the apps run:
+```
+make down
+```
+
 # Working on Projects
 All development will be done in projects located under apps/ and packages/.
 

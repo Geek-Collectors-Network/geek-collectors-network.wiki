@@ -36,7 +36,9 @@ Provide a step-by-step guide on how to reproduce the issue. This will help other
 2. Navigate to the search page within the application.
 3. Input the keyword "apple" into the search bar.
 4. Observe that the results displayed do not accurately match the inputted keyword (e.g., results for "apples" instead of "apple").
-
+&nbsp;
+&nbsp;
+&nbsp;
 # Task
 
 ## Description
@@ -54,7 +56,9 @@ This section is **omitable** if there is no clear solution.
 To implement this feature, we need to:
 1. Design a UI for creating custom dashboards by selecting widgets from a predefined list.
 2. Ensure that the dashboard remains responsive and functional across various screen sizes and devices.
-
+&nbsp;
+&nbsp;
+&nbsp;
 # Pull Request
 
 ## Summary

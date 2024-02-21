@@ -24,7 +24,7 @@ The apps are:
 - `api-dev` - the backend api
 - `frontend-dev` - the clientside frontend
 - `mysql-dev` - the MySQL database
-- `phpmyadmin-dev` - a DB admin app for viewing the database at `localhost:3007`
+- `phpmyadmin-dev` - a DB admin app for viewing the database at `localhost:3307`
 
 **OR** launch each manually by changing the directory to each project in "apps/" and running:
 ```

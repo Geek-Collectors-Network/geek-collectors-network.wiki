@@ -65,3 +65,16 @@ docker run --rm -v "$(pwd)/docker/mysql/initdb:/docker-entrypoint-initdb.d" -e M
 
 If `ctrl-C` doesn't end this you can do so from another terminal by running `docker rm -f gcn-mysql`.
 
+### Recreating the database (locally)
+
+Current steps to recreate database, i.e. after modifying the schema:
+
+First go to phpMyAdmin and drop all the tables.
+
+Then from `/apps/api` run
+```
+npx --no-install drizzle-kit drop  # may need to do this a few times to clear all migrations 
+npm run migrate
+```
+
+Then run `make dev` from the home directory.

@@ -30,6 +30,10 @@ The apps are:
 ```
 npm run start:dev
 ```
+... or to run from any directory via setting workspace name:
+```
+npm run -w apps/api start:dev
+```
 
 To view server output run:
 ```
@@ -57,7 +61,18 @@ npm install -w ./apps/api -D @types/helmet
 
 # Database
 
-Can be started manually by running:
+Start up MySQL and phpMyAdmin (alias for `resource`/`resources`) and populate with dummy data:
+```
+make res
+```
+Drop all tables by running:
+```
+make clean-db
+```
+
+### Manual database operations
+
+Start manually by running:
 
 ```
 docker run --rm -v "$(pwd)/docker/mysql/initdb:/docker-entrypoint-initdb.d" -e MYSQL_ROOT_PASSWORD=dev -p 0.0.0.0:3306:3306 --name gcn-mysql mysql:8.3.0
@@ -65,13 +80,9 @@ docker run --rm -v "$(pwd)/docker/mysql/initdb:/docker-entrypoint-initdb.d" -e M
 
 If `ctrl-C` doesn't end this you can do so from another terminal by running `docker rm -f gcn-mysql`.
 
-### Recreating the database (locally)
+**Recreating the database (locally) i.e. after modifying the schema:** 
 
-Current steps to recreate database, i.e. after modifying the schema:
-
-First go to phpMyAdmin and drop all the tables.
-
-Then from `/apps/api` run
+Drop tables, then from `/apps/api` run
 ```
 npx --no-install drizzle-kit drop  # may need to do this a few times to clear all migrations 
 npm run migrate
